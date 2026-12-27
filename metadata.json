@@ -1,0 +1,6 @@
+{
+  "name": "EuroFolio",
+  "description": "European resume builder with authentic Europass format support, CEFR language grid, country-specific CV presets, and vector A4 PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
